@@ -25,7 +25,6 @@
 <br/>
 
 **[About](#-about-me)** &nbsp;·&nbsp;
-**[Projects](#-featured-projects)** &nbsp;·&nbsp;
 **[Tech Stack](#️-tech-stack)** &nbsp;·&nbsp;
 **[Stats](#-github-statistics)** &nbsp;·&nbsp;
 **[Connect](#-lets-connect)**
