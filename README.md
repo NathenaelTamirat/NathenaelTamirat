@@ -48,63 +48,7 @@ I'm a passionate **Full-Stack Developer** focused on building **scalable web app
 
 <br/>
 
-<!-- ===================== PROJECTS ===================== -->
-## 📌 Featured Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NathenaelTamirat/Agri-Voice">🌾 AgriVoice AI</a></h3>
-      Ethiopian agricultural market-intelligence platform. Collects attributable crop-price reports, computes confidence-scored crop and market snapshots, and surfaces them through a public dashboard and a multilingual web experience.
-      <br/><br/>
-      <code>Laravel</code> <code>React</code> <code>TypeScript</code> <code>Inertia</code> <code>Tailwind</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NathenaelTamirat/driversschoolmanagement">🚗 Driving School Management</a></h3>
-      Modular-monolith platform for driving schools: student onboarding, compliance with Ethiopian transport authorities (ERTA/Meklit), learning management, exam booking and more.
-      <br/><br/>
-      <code>Ruby on Rails</code> <code>PostgreSQL</code> <code>TypeScript</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/BITS-College-Luna-Aether-Labs/BITS-CMS">📰 BITS CMS</a></h3>
-      A content management system for the BITS College News &amp; Events section.
-      <br/><br/>
-      <code>TypeScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NathenaelTamirat/Hono-API">⚡ Hono Modular REST API</a></h3>
-      A clean, scalable REST API showing modular routing, relational data modelling and a service layer that separates routes from business logic.
-      <br/><br/>
-      <code>Hono</code> <code>TypeScript</code> <code>Prisma</code> <code>SQLite</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NathenaelTamirat/Gun-Rangers-Squad">🎯 Gun Rangers Squad</a></h3>
-      A front-end physics game where two guns battle in an arena: you fire by clicking or tapping, an AI controls the bot, and recoil physics decides the fight.
-      <br/><br/>
-      <code>Next.js</code> <code>Matter.js</code> <code>HTML5 Canvas</code>
-      <br/><br/>
-      <a href="https://gun-rangers-squad.vercel.app">Play it ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/NathenaelTamirat/vscode-meme-errors">😂 VS Code Meme Errors</a></h3>
-      A VS Code extension that plays a meme reaction video when an error diagnostic is visible in the active editor.
-      <br/><br/>
-      <code>TypeScript</code> <code>VS Code API</code>
-    </td>
-  </tr>
-</table>
-
-<div align="right">
-
-[See all repositories →](https://github.com/NathenaelTamirat?tab=repositories)
-
-</div>
-
-<br/>
 
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
